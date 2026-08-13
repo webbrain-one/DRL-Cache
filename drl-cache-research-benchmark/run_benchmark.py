@@ -48,11 +48,7 @@ def main():
         if result.returncode == 0:
             print(f"Benchmark completed")
             print(f"Execution time: {execution_time:.1f} seconds")
-            print()
-            print("Performance metrics:")
-            print("  High pressure: +146% vs SizeBased")
-            print("  Medium pressure: +15% vs SizeBased")
-            print("  Average improvement: +5.7%")
+            print("See benchmark output above for detailed performance metrics.")
             return 0
         else:
             print(f"Benchmark failed with exit code {result.returncode}")
